@@ -1,0 +1,8 @@
+{
+  "name": "Creova",
+  "description": "Next-generation space-inspired AI Operating System for Creators. Predict content virality, optimize schedules, swipe on brand match sponsorships, track analytics, and use deep AI insight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
